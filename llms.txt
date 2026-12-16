@@ -4,12 +4,12 @@
 
 - Canonical Website: https://sanket.run.place/
 - Sitemap: https://sanket.run.place/sitemap.xml
-- Email: sanketghorai01@gmail.com
+- Email: sanketghorai15@gmail.com
 - GitHub: https://github.com/sank-noobcoder
 - LinkedIn: https://www.linkedin.com/in/sanket-ghorai
 
 ## Education
-- Bachelor of Science in Computer Science — RCC Institute of Information Technology, Kolkata, India (2023–2027)
+- Bachelor in Computer Science — RCC Institute of Information Technology, Kolkata, India (2023–2027)
 
 ## Core Capabilities & Tech Stack
 - **Full Stack Web Development**: React.js, Next.js, Node.js, Express.js, MongoDB, MySQL, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, REST APIs, JWT Authentication, Three.js
@@ -18,9 +18,9 @@
 
 ## Experience
 - **Research Intern — IIEST Shibpur, Howrah** (Aug 2026 – Present): Building Physics-Informed Neural Networks (PINNs) and CNN surrogate models in Python to predict fluid pressure and velocity fields faster than traditional CFD solvers. Embedded Navier-Stokes equations into the loss function for physically valid predictions, resolving numerical edge cases and documenting results for the research team.
-- **AI / ML Intern — AICTE TechSaksham (Microsoft & SAP)** (Nov–Dec 2024): Built real-time object detection and image classification pipelines using Python, TensorFlow, Azure, and computer vision.
-- **AI & Data Analytics Intern — AICTE Shell Skills4Future** (Dec 2024–Jan 2025): Designed a plant disease detection model achieving 85% accuracy with PyTorch, TensorFlow, and OpenCV, paired with Power BI dashboards.
 - **Cyber Security Intern — AICTE IBM SkillsBuild** (Jan–Feb 2025): Engineered a cryptographic image steganography tool focused on confidentiality, integrity, and security testing.
+- **AI & Data Analytics Intern — AICTE Shell Skills4Future** (Dec 2024–Jan 2025): Designed a plant disease detection model achieving 85% accuracy with PyTorch, TensorFlow, and OpenCV, paired with Power BI dashboards.
+- **AI / ML Intern — AICTE TechSaksham (Microsoft & SAP)** (Nov–Dec 2024): Built real-time object detection and image classification pipelines using Python, TensorFlow, Azure, and computer vision.
 
 ## Featured Projects
 - [Real-Time Stock Analysis Platform](https://stock-o.vercel.app/): MERN stack market analytics app with JWT authentication, financial APIs, and AI stock price prediction deployed on Vercel.
