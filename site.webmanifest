@@ -1,0 +1,17 @@
+{
+  "name": "Sanket Ghorai | Full Stack & AI/ML Developer Portfolio",
+  "short_name": "Sanket Ghorai",
+  "description": "Interactive 3D developer portfolio of Sanket Ghorai — Full Stack MERN & Next.js Developer, Three.js creator, and AI/ML engineer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#0a0e17",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sanket.run.place/</loc>
+    <lastmod>2026-04-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sanket.run.place/images/preview1.png</image:loc>
+      <image:title>Sanket Ghorai 3D Developer Portfolio</image:title>
+      <image:caption>Interactive 3D developer portfolio of Sanket Ghorai, Full Stack and AI/ML Developer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanket.run.place/images/stock.png</image:loc>
+      <image:title>Real-Time Stock Analysis Platform</image:title>
+      <image:caption>MERN stack trading and market analytics platform with predictive AI models</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanket.run.place/images/plant.png</image:loc>
+      <image:title>Plant Disease Detection System for Sustainable Agriculture</image:title>
+      <image:caption>TensorFlow, PyTorch, OpenCV, and MobileNetV2 plant pathology web application</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanket.run.place/images/segeno.png</image:loc>
+      <image:title>Image Steganography System</image:title>
+      <image:caption>Python and Streamlit secure LSB image steganography and cryptography application</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanket.run.place/images/d.png</image:loc>
+      <image:title>Disease Diagnosis and Recommendation System</image:title>
+      <image:caption>AI diagnostic web tool built with Python, TensorFlow, Scikit-Learn, and Streamlit</image:caption>
+    </image:image>
+  </url>
+</urlset>

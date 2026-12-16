@@ -1,0 +1,35 @@
+# Sanket Ghorai — Full Stack & AI/ML Developer Portfolio
+
+> Official personal portfolio of Sanket Ghorai, a Computer Science undergraduate at RCC Institute of Information Technology (Kolkata, India) and Research Intern at IIEST Shibpur, specializing in Full Stack Web Development (MERN, Next.js, TypeScript, Three.js), Physics-Informed Neural Networks (PINNs), and Applied AI / Machine Learning & Cybersecurity.
+
+- Canonical Website: https://sanket.run.place/
+- Sitemap: https://sanket.run.place/sitemap.xml
+- Email: sanketghorai01@gmail.com
+- GitHub: https://github.com/sank-noobcoder
+- LinkedIn: https://www.linkedin.com/in/sanket-ghorai
+
+## Education
+- Bachelor of Science in Computer Science — RCC Institute of Information Technology, Kolkata, India (2023–2027)
+
+## Core Capabilities & Tech Stack
+- **Full Stack Web Development**: React.js, Next.js, Node.js, Express.js, MongoDB, MySQL, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, REST APIs, JWT Authentication, Three.js
+- **AI, Scientific ML & Automation**: Python, Physics-Informed Neural Networks (PINNs), CNN Surrogate Modeling, Navier-Stokes PDE Loss Constraints, TensorFlow, PyTorch, OpenCV, Scikit-Learn, Streamlit, LLMs & Agents, RAG & Retrieval, Power BI
+- **Cybersecurity & Foundations**: Network Security, Cryptography, LSB Image Steganography, Data Structures & Algorithms, OOP
+
+## Experience
+- **Research Intern — IIEST Shibpur, Howrah** (Aug 2026 – Present): Building Physics-Informed Neural Networks (PINNs) and CNN surrogate models in Python to predict fluid pressure and velocity fields faster than traditional CFD solvers. Embedded Navier-Stokes equations into the loss function for physically valid predictions, resolving numerical edge cases and documenting results for the research team.
+- **AI / ML Intern — AICTE TechSaksham (Microsoft & SAP)** (Nov–Dec 2024): Built real-time object detection and image classification pipelines using Python, TensorFlow, Azure, and computer vision.
+- **AI & Data Analytics Intern — AICTE Shell Skills4Future** (Dec 2024–Jan 2025): Designed a plant disease detection model achieving 85% accuracy with PyTorch, TensorFlow, and OpenCV, paired with Power BI dashboards.
+- **Cyber Security Intern — AICTE IBM SkillsBuild** (Jan–Feb 2025): Engineered a cryptographic image steganography tool focused on confidentiality, integrity, and security testing.
+
+## Featured Projects
+- [Real-Time Stock Analysis Platform](https://stock-o.vercel.app/): MERN stack market analytics app with JWT authentication, financial APIs, and AI stock price prediction deployed on Vercel.
+- [Plant Disease Detection System for Sustainable Agriculture](https://github.com/sank-noobcoder/Plant-Disease-Detection-System-for-Sustainable-Agriculture): Deep learning plant pathology classifier built with TensorFlow, PyTorch, OpenCV, MobileNetV2, and Streamlit (85% accuracy).
+- [Image Steganography System](https://github.com/sank-noobcoder/SECURE-DATA-HIDING-IN-IMAGES-USING-STEGANOGRAPHY): Secure Python & Streamlit data-hiding tool combining cryptography with LSB steganography via Pillow, Stegano, OpenCV, and NumPy.
+- [Disease Diagnosis and Recommendation System](https://github.com/sank-noobcoder/disease-diagnosis-using-ai): Predictive healthcare web app using Python, TensorFlow, Scikit-Learn, Streamlit, Matplotlib, and Seaborn.
+
+## Certifications
+- Backend Development Course — PW Skills (Apr 2024)
+- AI for Entrepreneurship — Intel (Mar 2025)
+- Python Software Programmer Certification (Sep 2025)
+- AI Progression Program — Intel & RCC Institute of Information Technology (Dec 2025)
