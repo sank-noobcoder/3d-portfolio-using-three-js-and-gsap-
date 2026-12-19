@@ -1,4 +1,4 @@
-import{j as I,i as vt}from"./index-B6uaEjdL.js";import{r as wt}from"./react-vendor-F9Y4d3HK.js";import{S as bt}from"./ScrollTrigger-D1XJUMov.js";import{g as Tt}from"./gsap-vendor-Bt4V-43y.js";/*!
+import{j as I,i as vt}from"./index-C_IpVl3B.js";import{r as wt}from"./react-vendor-F9Y4d3HK.js";import{S as bt}from"./ScrollTrigger-D1XJUMov.js";import{g as Tt}from"./gsap-vendor-Bt4V-43y.js";/*!
  * SplitText 3.14.2
  * https://gsap.com
  *
